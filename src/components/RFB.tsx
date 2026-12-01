@@ -9,7 +9,11 @@ const ReactFloatingBalloons = dynamic(
   { ssr: false },
 );
 
-export default function RFB({ count }: { count: number }) {
+export default function RFB({ count, text }: { count: number; text?: string }) {
+  const isBirthday =
+    typeof window !== "undefined" &&
+    new Date().getMonth() === 11 && new Date().getDate() === 14;
+  const msgText = text ?? (isBirthday ? "Happy Birthday!" : "Kriti");
   const [supportsTouch, setSupportsTouch] = useState(false);
 
   useEffect(() => {
@@ -24,7 +28,7 @@ export default function RFB({ count }: { count: number }) {
   return (
     <ReactFloatingBalloons
       count={count}
-      msgText="Kriti"
+      msgText={msgText}
       colors={["red", "purple", "yellow", "blue", "orange"]}
     />
   );

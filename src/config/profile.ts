@@ -112,7 +112,7 @@ export const profile: ProfileConfig = {
         id: "8",
         url: "../photos/8.jpeg",
         alt: "#InMyPrettyEra",
-        caption: "Sea view",
+        caption: "Mirror view",
         date: "2026-05-29",
       },
       {
