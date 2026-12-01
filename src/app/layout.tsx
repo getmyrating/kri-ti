@@ -2,6 +2,7 @@ import { profile } from "@/config/profile";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import BirthdayPopper from "@/components/BirthdayPopper";
 import RegisterSW from "@/components/RegisterSW";
 
 const geistSans = Geist({
@@ -34,6 +35,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <BirthdayPopper />
         <RegisterSW />
         {children}
       </body>
