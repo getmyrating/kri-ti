@@ -136,6 +136,13 @@ export const profile: ProfileConfig = {
         caption: "October vibes",
         date: "2026-10-05",
       },
+      {
+        id: "12",
+        url: "../photos/12.jpeg",
+        alt: "#InMyPrettyEra",
+        caption: "Autumn walk",
+        date: "2026-10-06",
+      },
     ],
   },
 };
