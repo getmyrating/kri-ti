@@ -129,6 +129,13 @@ export const profile: ProfileConfig = {
         caption: "Beach Side",
         date: "2026-05-28",
       },
+      {
+        id: "11",
+        url: "../photos/11.jpeg",
+        alt: "#InMyPrettyEra",
+        caption: "October vibes",
+        date: "2026-10-05",
+      },
     ],
   },
 };
